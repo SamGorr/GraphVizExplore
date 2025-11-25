@@ -1,0 +1,5 @@
+{
+  "name": "GraphViz Explorer",
+  "description": "A comparative explorer for React network graph visualization libraries showcasing a banking transaction dataset.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,36 @@
+{
+  "name": "graphviz-explorer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "lucide-react": "^0.554.0",
+    "react-dom": "^19.2.0",
+    "reactflow": "^11.11.4",
+    "cytoscape": "^3.33.1",
+    "react-force-graph-2d": "^1.29.0",
+    "d3": "7.9.0",
+    "vis-network": "9.1.9",
+    "vis-data": "7.1.9",
+    "vis-util": "5.0.7",
+    "graphology": "0.25.4",
+    "sigma": "2.4.0",
+    "@visx/group": "3.3.0",
+    "@visx/shape": "3.3.0",
+    "@visx/network": "3.3.0",
+    "@visx/zoom": "3.3.0",
+    "@visx/responsive": "3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
